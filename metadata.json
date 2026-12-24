@@ -1,0 +1,6 @@
+{
+  "name": "AuditQ 2027",
+  "description": "ปฏิทินลงคิววัน Audit ปี 2027 แบบเรียลไทม์ ซิงค์กับ Google Sheets พร้อมติดตามสถานะใบงานประจำสัปดาห์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
